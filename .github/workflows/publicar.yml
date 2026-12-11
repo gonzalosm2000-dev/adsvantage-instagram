@@ -1,0 +1,39 @@
+# Cada 30 minutos mira si toca publicar algo de las tandas aprobadas (las que están en main).
+name: Publicar en Instagram
+on:
+  schedule:
+    - cron: '*/30 6-21 * * *'
+  workflow_dispatch:
+    inputs:
+      prueba:
+        description: 'Solo probar (no publica)'
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Publicar lo que toque
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT: ${{ secrets.TELEGRAM_CHAT }}
+          REPO: ${{ github.repository }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.prueba && '1' || '0' }}
+        run: node scripts/publicar.js
+      - name: Apuntar lo publicado
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add estado/publicadas.json
+          git diff --cached --quiet || (git commit -m "Publicado en Instagram" && git pull --rebase && git push)
