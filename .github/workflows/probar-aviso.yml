@@ -13,4 +13,5 @@ jobs:
       - env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT: ${{ secrets.TELEGRAM_CHAT }}
-        run: node scripts/telegram.js "✅ Instagram Ads Vantage: los avisos funcionan. Aquí te diré cuándo se publica algo, si falla o si hay una tanda nueva para aprobar."
+        run: |
+          node scripts/telegram.js "✅ Instagram Ads Vantage: los avisos funcionan. Aquí te diré cuándo se publica algo, si falla o si hay una tanda nueva para aprobar."
