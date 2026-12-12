@@ -1,0 +1,554 @@
+[
+  {
+    "id": "01-somos-ads-vantage",
+    "fecha": "2026-12-14",
+    "pilar": "Cómo trabajamos",
+    "slides": [
+      {
+        "t": "portada",
+        "kicker": "Encantados",
+        "title": "Somos Ads Vantage",
+        "sub": "Anuncios en Google, Instagram y Facebook que traen clientes de verdad."
+      },
+      {
+        "t": "punto",
+        "n": "1",
+        "title": "Qué hacemos",
+        "text": "Creamos y llevamos los anuncios de tu negocio en Google, Instagram y Facebook. Tú atiendes a los clientes; nosotros hacemos que lleguen."
+      },
+      {
+        "t": "punto",
+        "n": "2",
+        "title": "Para quién",
+        "text": "Negocios con local o con servicio: restaurantes, tiendas, clínicas, centros de estética, talleres, despachos… De Salamanca y de toda España."
+      },
+      {
+        "t": "punto",
+        "n": "3",
+        "title": "Cómo",
+        "text": "Primero miramos tu negocio gratis. Luego creamos los anuncios, los ajustamos cada semana y cada mes te contamos, claro y sin jerga, qué ha pasado."
+      },
+      {
+        "t": "cierre",
+        "title": "¿Te miramos tu negocio gratis?",
+        "text": "Escríbenos un mensaje con el nombre de tu negocio y te decimos qué mejorar."
+      }
+    ],
+    "pie": "Hola 👋 Somos Ads Vantage, una agencia de Salamanca que hace una cosa: anuncios en Google, Instagram y Facebook que traen clientes.\n\nAquí vas a encontrar consejos claros para que tu negocio se vea más y venda más, sin palabras raras.\n\n¿Quieres que miremos tu negocio? Escríbenos un mensaje con su nombre y te decimos, gratis, qué mejorar.",
+    "hashtags": "#marketingdigital #publicidadonline #salamanca #negocioslocales #pymes #emprendedores #googleads #metaads"
+  },
+  {
+    "id": "02-errores-anuncios-instagram",
+    "fecha": "2026-12-16",
+    "pilar": "Errores que cuestan clientes",
+    "slides": [
+      {
+        "t": "portada",
+        "kicker": "Errores",
+        "title": "5 errores que hacen que tus anuncios de Instagram tiren el dinero",
+        "sub": "Y cómo evitarlos desde hoy."
+      },
+      {
+        "t": "punto",
+        "n": "1",
+        "title": "Darle a «Promocionar» sin más",
+        "text": "El botón de promocionar es cómodo, pero te deja pocas opciones. Desde el Administrador de anuncios eliges mejor a quién llega y qué quieres conseguir."
+      },
+      {
+        "t": "punto",
+        "n": "2",
+        "title": "No elegir un objetivo",
+        "text": "No es lo mismo buscar «me gusta» que mensajes o reservas. Si no le dices a Meta qué quieres, te dará lo más barato: visitas que no compran."
+      },
+      {
+        "t": "punto",
+        "n": "3",
+        "title": "Hablarle a todo el mundo",
+        "text": "Un anuncio para «todo el mundo» no convence a nadie. Piensa en quién es tu cliente ideal y háblale a esa persona."
+      },
+      {
+        "t": "punto",
+        "n": "4",
+        "title": "No decir qué ofreces",
+        "text": "Una foto bonita no basta. En dos segundos tiene que quedar claro qué vendes, por qué tú y qué tiene que hacer la persona."
+      },
+      {
+        "t": "punto",
+        "n": "5",
+        "title": "Mandar a un perfil a medias",
+        "text": "Si el anuncio lleva a un perfil sin publicaciones, sin horario o sin forma de contacto, el dinero se queda por el camino."
+      },
+      {
+        "t": "cierre",
+        "title": "¿Te suena alguno?",
+        "text": "Escríbenos y te decimos qué cambiar en tus anuncios, gratis."
+      }
+    ],
+    "pie": "Muchos negocios prueban los anuncios de Instagram, ven que «no funcionan» y lo dejan. Casi siempre es por uno de estos 5 errores 👆\n\nLa buena noticia: todos tienen arreglo.\n\nGuárdalo para cuando vayas a lanzar tu próximo anuncio. Y si quieres que le echemos un ojo al tuyo, escríbenos.",
+    "hashtags": "#publicidadeninstagram #metaads #anunciosenredes #marketingdigital #negocioslocales #pymes #salamanca #consejosdemarketing"
+  },
+  {
+    "id": "03-google-o-instagram",
+    "fecha": "2026-12-18",
+    "pilar": "Consejos rápidos",
+    "slides": [
+      {
+        "t": "portada",
+        "kicker": "Consejo",
+        "title": "¿Google o Instagram? Dónde anunciar tu negocio",
+        "sub": "Depende de una pregunta muy sencilla."
+      },
+      {
+        "t": "punto",
+        "n": "?",
+        "title": "La pregunta",
+        "text": "¿Tu cliente ya te está buscando, o todavía no sabe que te necesita?"
+      },
+      {
+        "t": "punto",
+        "n": "G",
+        "title": "Si ya te busca: Google",
+        "text": "Quien escribe «fontanero urgente» o «dentista cerca» ya quiere comprar. En Google apareces justo en ese momento."
+      },
+      {
+        "t": "punto",
+        "n": "IG",
+        "title": "Si hay que despertar las ganas: Instagram",
+        "text": "Nadie busca «regalo original» hasta que lo ve en el móvil. Instagram y Facebook sirven para que te descubran."
+      },
+      {
+        "t": "punto",
+        "n": "+",
+        "title": "Muchas veces, los dos",
+        "text": "Instagram hace que te conozcan y Google te encuentra cuando por fin te buscan. Juntos se ayudan."
+      },
+      {
+        "t": "cierre",
+        "title": "¿No sabes cuál es el tuyo?",
+        "text": "Cuéntanos qué negocio tienes y te decimos por dónde empezar."
+      }
+    ],
+    "pie": "Es la pregunta que más nos hacen: ¿me anuncio en Google o en Instagram? 🤔\n\nLa respuesta depende de si tu cliente ya te busca o si hay que despertarle las ganas. Desliza y lo verás claro.\n\n¿Dudas con tu caso? Escríbenos y te lo decimos.",
+    "hashtags": "#googleads #metaads #publicidadonline #marketingdigital #negocioslocales #pymes #salamanca #emprendedores"
+  },
+  {
+    "id": "04-auditoria-gratis",
+    "fecha": "2026-12-21",
+    "pilar": "Cómo trabajamos",
+    "slides": [
+      {
+        "t": "portada",
+        "kicker": "Gratis",
+        "title": "Te decimos qué mejorar en tu negocio",
+        "sub": "Sin compromiso y sin letra pequeña."
+      },
+      {
+        "t": "punto",
+        "n": "1",
+        "title": "Tu web",
+        "text": "Si se entiende qué vendes, si carga bien en el móvil y si es fácil contactar contigo."
+      },
+      {
+        "t": "punto",
+        "n": "2",
+        "title": "Tu ficha de Google",
+        "text": "Horario, fotos, reseñas y si sales cuando alguien busca lo que haces cerca de ti."
+      },
+      {
+        "t": "punto",
+        "n": "3",
+        "title": "Tus redes y tus anuncios",
+        "text": "Qué transmite tu perfil y, si ya te anuncias, dónde se te puede estar yendo el dinero."
+      },
+      {
+        "t": "cierre",
+        "title": "¿Cómo la pides?",
+        "text": "Mándanos un mensaje con el nombre de tu negocio y tu ciudad. Te contestamos con lo que vemos."
+      }
+    ],
+    "pie": "Te miramos el negocio gratis 🔍\n\nRevisamos tu web, tu ficha de Google y tus redes, y te decimos qué cambiaríamos. Si luego quieres que te ayudemos, genial; y si no, te quedas con los consejos.\n\nSolo tienes que escribirnos un mensaje con el nombre de tu negocio y tu ciudad.",
+    "hashtags": "#auditoriagratis #marketingdigital #negocioslocales #pymes #salamanca #googleads #metaads #emprendedores"
+  },
+  {
+    "id": "05-ficha-de-google",
+    "fecha": "2026-12-23",
+    "pilar": "Errores que cuestan clientes",
+    "slides": [
+      {
+        "t": "portada",
+        "kicker": "Revisa hoy",
+        "title": "Tu ficha de Google: 6 cosas que revisar antes de fiestas",
+        "sub": "Es lo primero que ve quien te busca."
+      },
+      {
+        "t": "punto",
+        "n": "1",
+        "title": "Horario de festivos",
+        "text": "Pon el horario especial de Navidad. No hay nada peor que ir a un sitio que Google da por abierto y encontrarlo cerrado."
+      },
+      {
+        "t": "punto",
+        "n": "2",
+        "title": "Fotos recientes",
+        "text": "Sube fotos de ahora: el local, el equipo, lo que vendes. Las fotos viejas o borrosas espantan."
+      },
+      {
+        "t": "punto",
+        "n": "3",
+        "title": "La categoría correcta",
+        "text": "Elige la categoría que mejor describe lo que haces. Es lo que decide para qué búsquedas apareces."
+      },
+      {
+        "t": "punto",
+        "n": "4",
+        "title": "Reseñas respondidas",
+        "text": "Contesta a todas, también a las malas, con educación. Quien lee las reseñas también lee tus respuestas."
+      },
+      {
+        "t": "punto",
+        "n": "5",
+        "title": "Teléfono y web",
+        "text": "Comprueba que el teléfono funciona y que el enlace lleva a tu web, no a una página rota."
+      },
+      {
+        "t": "punto",
+        "n": "6",
+        "title": "Descripción clara",
+        "text": "Explica en dos o tres frases qué haces y para quién. Sin rodeos."
+      },
+      {
+        "t": "cierre",
+        "title": "¿La revisamos contigo?",
+        "text": "Escríbenos el nombre de tu negocio y te decimos qué arreglar."
+      }
+    ],
+    "pie": "Estos días mucha gente busca en Google dónde ir, qué comprar y qué está abierto 🎄\n\nTu ficha de Google es tu escaparate en internet, y se arregla en un rato. Aquí tienes 6 cosas que revisar hoy mismo.\n\nGuárdalo y, si quieres, te la miramos nosotros.",
+    "hashtags": "#googlemybusiness #fichadegoogle #seolocal #negocioslocales #salamanca #pymes #marketingdigital #navidad"
+  },
+  {
+    "id": "06-cuanto-invertir",
+    "fecha": "2026-12-28",
+    "pilar": "Consejos rápidos",
+    "slides": [
+      {
+        "t": "portada",
+        "kicker": "Consejo",
+        "title": "¿Cuánto invertir en anuncios si estás empezando?",
+        "sub": "Sin cifras mágicas: con cabeza."
+      },
+      {
+        "t": "punto",
+        "n": "1",
+        "title": "Empieza pequeño",
+        "text": "Elige una cantidad que puedas permitirte mientras aprendes qué funciona. Mejor poco y bien que mucho a ciegas."
+      },
+      {
+        "t": "punto",
+        "n": "2",
+        "title": "Dale tiempo",
+        "text": "Los primeros días los anuncios todavía están aprendiendo. Juzga los resultados después de unas semanas, no después de una tarde."
+      },
+      {
+        "t": "punto",
+        "n": "3",
+        "title": "Mide lo que importa",
+        "text": "No cuentes «me gusta»: cuenta cuánto te cuesta cada llamada, mensaje o reserva. Ese es tu número."
+      },
+      {
+        "t": "punto",
+        "n": "4",
+        "title": "Sube lo que funciona",
+        "text": "Cuando un anuncio te trae clientes a un coste que te compensa, súbele el presupuesto poco a poco. Lo que no funciona, se apaga."
+      },
+      {
+        "t": "cierre",
+        "title": "¿Calculamos el tuyo?",
+        "text": "Cuéntanos tu negocio y te decimos cómo empezaríamos."
+      }
+    ],
+    "pie": "«¿Cuánto me tengo que gastar en anuncios?» 💸\n\nNo hay una cifra que valga para todos, pero sí una forma sensata de empezar sin tirar el dinero. Te la contamos en 4 pasos.\n\nY si quieres un plan para tu negocio, escríbenos.",
+    "hashtags": "#publicidadonline #presupuesto #googleads #metaads #marketingdigital #pymes #negocioslocales #salamanca"
+  },
+  {
+    "id": "07-como-trabajamos",
+    "fecha": "2026-12-30",
+    "pilar": "Cómo trabajamos",
+    "slides": [
+      {
+        "t": "portada",
+        "kicker": "Paso a paso",
+        "title": "Así trabajamos en Ads Vantage",
+        "sub": "Cuatro pasos, sin sorpresas."
+      },
+      {
+        "t": "punto",
+        "n": "1",
+        "title": "Análisis gratis",
+        "text": "Miramos tu negocio, tu competencia y lo que ya haces en internet. Te contamos lo que vemos, aunque luego no trabajemos juntos."
+      },
+      {
+        "t": "punto",
+        "n": "2",
+        "title": "Creamos los anuncios",
+        "text": "Textos, imágenes y a quién le llegan. Todo pensado para que te escriban, te llamen o vengan."
+      },
+      {
+        "t": "punto",
+        "n": "3",
+        "title": "Los ajustamos cada semana",
+        "text": "Miramos qué funciona y qué no, y lo vamos cambiando. Los anuncios no se dejan solos."
+      },
+      {
+        "t": "punto",
+        "n": "4",
+        "title": "Informe cada mes",
+        "text": "Te explicamos, claro y sin jerga, qué ha pasado con tu dinero y qué vamos a hacer el mes siguiente."
+      },
+      {
+        "t": "cierre",
+        "title": "¿Empezamos por el primero?",
+        "text": "Escríbenos y te hacemos el análisis gratis."
+      }
+    ],
+    "pie": "Mucha gente no se anima con una agencia porque no sabe qué va a pasar con su dinero. Por eso te contamos cómo trabajamos, paso a paso 👆\n\nEl primer paso es gratis: analizamos tu negocio y te decimos qué haríamos.\n\nEscríbenos un mensaje y empezamos.",
+    "hashtags": "#agenciademarketing #marketingdigital #publicidadonline #googleads #metaads #pymes #salamanca #negocioslocales"
+  },
+  {
+    "id": "08-me-gusta-no-clientes",
+    "fecha": "2027-01-04",
+    "pilar": "Errores que cuestan clientes",
+    "slides": [
+      {
+        "t": "portada",
+        "kicker": "Errores",
+        "title": "Te dan «me gusta», pero no te traen clientes",
+        "sub": "Por qué pasa y qué hacer."
+      },
+      {
+        "t": "punto",
+        "n": "1",
+        "title": "Pides lo que no quieres",
+        "text": "Si el anuncio busca interacción, Meta te trae gente que da «me gusta». Pide mensajes, llamadas o reservas."
+      },
+      {
+        "t": "punto",
+        "n": "2",
+        "title": "No dices qué hacer",
+        "text": "Termina cada anuncio con una acción clara: «Reserva», «Escríbenos», «Pide cita». Si no lo pides, no pasa."
+      },
+      {
+        "t": "punto",
+        "n": "3",
+        "title": "Lo pones difícil",
+        "text": "Si para contactarte hay que buscar el teléfono o rellenar un formulario largo, mucha gente se rinde por el camino."
+      },
+      {
+        "t": "punto",
+        "n": "4",
+        "title": "Contestas tarde",
+        "text": "Un mensaje que se contesta al día siguiente suele ser un cliente perdido. Responde rápido o deja una respuesta automática."
+      },
+      {
+        "t": "cierre",
+        "title": "¿Quieres clientes, no solo «me gusta»?",
+        "text": "Escríbenos y miramos tus anuncios contigo."
+      }
+    ],
+    "pie": "Un anuncio con muchos «me gusta» puede no darte ni un cliente ❤️ ≠ 💶\n\nSuele pasar por estas 4 razones, y todas tienen arreglo. Empezamos el año poniéndolo en orden.\n\n¿Te pasa? Escríbenos y lo miramos.",
+    "hashtags": "#metaads #publicidadeninstagram #anunciosenredes #marketingdigital #pymes #negocioslocales #salamanca #consejosdemarketing"
+  },
+  {
+    "id": "09-asi-analizamos-un-negocio",
+    "fecha": "2027-01-08",
+    "pilar": "Mini-auditorías tipo",
+    "slides": [
+      {
+        "t": "portada",
+        "kicker": "Mini-auditoría",
+        "title": "Así analizamos un negocio",
+        "sub": "Un ejemplo de lo que miramos, paso a paso."
+      },
+      {
+        "t": "punto",
+        "n": "1",
+        "title": "Lo buscamos como un cliente",
+        "text": "Escribimos en Google lo que buscaría alguien que lo necesita. ¿Sale? ¿Qué ve primero: fotos, nota, horario?"
+      },
+      {
+        "t": "punto",
+        "n": "2",
+        "title": "Leemos sus reseñas",
+        "text": "Qué alaban y de qué se quejan. Ahí suele estar el mejor argumento para sus anuncios."
+      },
+      {
+        "t": "punto",
+        "n": "3",
+        "title": "Miramos su web",
+        "text": "¿Se ve bien en el móvil? ¿Se entiende en 5 segundos qué ofrece? ¿Es fácil llamar o pedir cita?"
+      },
+      {
+        "t": "punto",
+        "n": "4",
+        "title": "Revisamos sus redes",
+        "text": "¿Dan ganas de contactar al ver el perfil? ¿Se ve su trabajo? ¿Se sabe dónde está y cómo escribirle?"
+      },
+      {
+        "t": "punto",
+        "n": "5",
+        "title": "Proponemos 3 cambios",
+        "text": "Siempre los tres que más pueden notarse, ordenados de más fácil a más trabajo."
+      },
+      {
+        "t": "cierre",
+        "title": "¿Lo hacemos con tu negocio?",
+        "text": "Mándanos su nombre y su ciudad. Es gratis."
+      }
+    ],
+    "pie": "¿Qué miramos cuando analizamos un negocio? 🔍 Te lo enseñamos paso a paso.\n\nNo es magia: es buscarlo como lo buscaría un cliente y fijarse en todo lo que pasa por el camino.\n\nSi quieres que lo hagamos con el tuyo, escríbenos.",
+    "hashtags": "#auditoriagratis #marketingdigital #negocioslocales #salamanca #pymes #seolocal #publicidadonline #emprendedores"
+  },
+  {
+    "id": "10-conseguir-resenas",
+    "fecha": "2027-01-11",
+    "pilar": "Consejos rápidos",
+    "slides": [
+      {
+        "t": "portada",
+        "kicker": "Consejo",
+        "title": "Cómo conseguir más reseñas en Google",
+        "sub": "Sin pedirlo de forma rara."
+      },
+      {
+        "t": "punto",
+        "n": "1",
+        "title": "Pídela en el buen momento",
+        "text": "Justo cuando el cliente te da las gracias o se va contento. Ese es el momento de decir: «¿Nos dejarías una reseña?»"
+      },
+      {
+        "t": "punto",
+        "n": "2",
+        "title": "Pónselo fácil",
+        "text": "Google te da un enlace directo para dejar reseñas. Ponlo en un QR en el mostrador, en el ticket o en tus mensajes."
+      },
+      {
+        "t": "punto",
+        "n": "3",
+        "title": "Contesta a todas",
+        "text": "Da las gracias a las buenas y responde con calma a las malas. Anima a más gente a escribir."
+      },
+      {
+        "t": "punto",
+        "n": "4",
+        "title": "Nunca las compres",
+        "text": "Las reseñas falsas están prohibidas y Google las borra. Además, los clientes las notan."
+      },
+      {
+        "t": "cierre",
+        "title": "¿Te preparamos el QR?",
+        "text": "Escríbenos y te decimos cómo hacerlo para tu negocio."
+      }
+    ],
+    "pie": "Las reseñas son lo primero que mira mucha gente antes de elegir un sitio ⭐\n\nConseguir más no es cuestión de suerte: es pedirlas en el momento justo y ponerlo fácil. Te contamos cómo.\n\nGuárdalo y, si quieres ayuda, escríbenos.",
+    "hashtags": "#reseñasgoogle #seolocal #fichadegoogle #negocioslocales #marketingdigital #pymes #salamanca #consejosdemarketing"
+  },
+  {
+    "id": "11-anuncio-que-vende",
+    "fecha": "2027-01-13",
+    "pilar": "Consejos rápidos",
+    "slides": [
+      {
+        "t": "portada",
+        "kicker": "Consejo",
+        "title": "Qué tiene que tener un anuncio que vende",
+        "sub": "Cinco piezas que no pueden faltar."
+      },
+      {
+        "t": "punto",
+        "n": "1",
+        "title": "Un gancho",
+        "text": "Lo primero que se ve tiene que hacer que la persona pare de deslizar: una pregunta, una imagen potente, un dato del cliente."
+      },
+      {
+        "t": "punto",
+        "n": "2",
+        "title": "Un problema que conoce",
+        "text": "Háblale de algo que le pasa a él: «¿Sin tiempo para cocinar?», «¿Te duele la espalda al trabajar?»."
+      },
+      {
+        "t": "punto",
+        "n": "3",
+        "title": "Tu solución, clara",
+        "text": "Qué ofreces y por qué tú. En una frase, sin adornos."
+      },
+      {
+        "t": "punto",
+        "n": "4",
+        "title": "Una prueba",
+        "text": "Una reseña real, una foto de tu trabajo, los años que llevas. Algo que dé confianza."
+      },
+      {
+        "t": "punto",
+        "n": "5",
+        "title": "Qué hacer ahora",
+        "text": "«Reserva», «Pide cita», «Escríbenos». Un solo paso, fácil."
+      },
+      {
+        "t": "cierre",
+        "title": "¿Revisamos el tuyo?",
+        "text": "Mándanos tu anuncio y te decimos qué pieza le falta."
+      }
+    ],
+    "pie": "Un anuncio que vende no es el más bonito: es el que tiene estas 5 piezas 🧩\n\nRepasa tu último anuncio. ¿Cuántas tiene?\n\nSi quieres una segunda opinión, mándanoslo por mensaje.",
+    "hashtags": "#publicidadonline #copywriting #metaads #googleads #marketingdigital #pymes #negocioslocales #salamanca"
+  },
+  {
+    "id": "12-ordena-tu-publicidad",
+    "fecha": "2027-01-15",
+    "pilar": "Cómo trabajamos",
+    "slides": [
+      {
+        "t": "portada",
+        "kicker": "Año nuevo",
+        "title": "5 preguntas para ordenar tu publicidad este año",
+        "sub": "Contéstalas con sinceridad."
+      },
+      {
+        "t": "punto",
+        "n": "1",
+        "title": "¿Sabes cuánto te cuesta un cliente?",
+        "text": "Si no lo sabes, es lo primero que hay que averiguar."
+      },
+      {
+        "t": "punto",
+        "n": "2",
+        "title": "¿Sabes de dónde vienen?",
+        "text": "Google, Instagram, boca a boca… Pregunta a tus clientes cómo te conocieron."
+      },
+      {
+        "t": "punto",
+        "n": "3",
+        "title": "¿Tu ficha de Google está al día?",
+        "text": "Horario, fotos, reseñas respondidas. Es tu escaparate en internet."
+      },
+      {
+        "t": "punto",
+        "n": "4",
+        "title": "¿Tus anuncios piden algo?",
+        "text": "Una llamada, un mensaje, una reserva. Si no piden nada, no traen nada."
+      },
+      {
+        "t": "punto",
+        "n": "5",
+        "title": "¿Alguien los revisa cada semana?",
+        "text": "Los anuncios que se dejan solos se estropean. Necesitan que alguien los mire."
+      },
+      {
+        "t": "cierre",
+        "title": "¿Alguna pregunta sin respuesta?",
+        "text": "Escríbenos y te ayudamos a contestarlas, gratis."
+      }
+    ],
+    "pie": "Empieza el año con la publicidad de tu negocio en orden 📋\n\nCinco preguntas rápidas. Si alguna te deja dudando, ahí tienes por dónde empezar.\n\n¿Te ayudamos? Escríbenos un mensaje con el nombre de tu negocio.",
+    "hashtags": "#marketingdigital #publicidadonline #pymes #negocioslocales #salamanca #emprendedores #googleads #metaads"
+  }
+]
