@@ -1,0 +1,16 @@
+# Manda un aviso de prueba a Telegram (se lanza a mano).
+name: Probar aviso de Telegram
+on:
+  workflow_dispatch:
+jobs:
+  aviso:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT: ${{ secrets.TELEGRAM_CHAT }}
+        run: node scripts/telegram.js "✅ Instagram Ads Vantage: los avisos funcionan. Aquí te diré cuándo se publica algo, si falla o si hay una tanda nueva para aprobar."
