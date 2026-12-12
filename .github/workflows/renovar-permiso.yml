@@ -1,8 +1,6 @@
-# El permiso de Instagram caduca a los 60 días: cada lunes se renueva solo.
+# YA NO HACE FALTA: el permiso actual (usuario del sistema de Meta) no caduca. Solo se lanza a mano.
 name: Renovar permiso de Instagram
 on:
-  schedule:
-    - cron: '0 7 * * 1'
   workflow_dispatch:
 jobs:
   renovar:

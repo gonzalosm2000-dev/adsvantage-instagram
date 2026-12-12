@@ -1,7 +1,7 @@
 // Publica en Instagram la publicación que toque (como mucho una por ejecución).
 // La lanza GitHub Actions cada 30 min. Solo mira las tandas que ya están en main (= aprobadas).
 // Variables: IG_TOKEN (obligatoria salvo en prueba), DRY_RUN=1 (no publica), TELEGRAM_TOKEN y TELEGRAM_CHAT (avisos),
-// REPO (usuario/repo, para las URL de las imágenes), RAMA (por defecto main), IG_API (versión de la API).
+// REPO (usuario/repo, para las URL de las imágenes), RAMA (por defecto main), IG_API (versión de la API), IG_USER_ID (cuenta de Instagram).
 const fs = require('fs');
 const path = require('path');
 const { avisar } = require('./telegram');
@@ -12,7 +12,9 @@ const estado = JSON.parse(fs.readFileSync(estadoFile, 'utf8'));
 const DRY = process.env.DRY_RUN === '1';
 const REPO = process.env.REPO || 'gonzalosm2000-dev/adsvantage-instagram';
 const RAMA = process.env.RAMA || 'main';
-const API = 'https://graph.instagram.com/' + (process.env.IG_API || 'v23.0');
+const API = 'https://graph.facebook.com/' + (process.env.IG_API || 'v23.0');
+// Cuenta @adsvantage.es (permiso permanente de un usuario del sistema del porfolio de Meta «Ads Vantage»)
+const IG_USER = process.env.IG_USER_ID || '17841427654049929';
 const TOKEN = process.env.IG_TOKEN;
 const MARGEN_H = 20; // si se pasó la hora hace más de esto, no se publica (se avisa)
 
@@ -58,24 +60,28 @@ async function publicar(tanda, p) {
     if (!fs.existsSync(f)) throw new Error('Falta la imagen ' + f);
   }
   const caption = p.pie + '\n\n' + p.hashtags;
-  if (DRY) { console.log('[PRUEBA] Publicaría', p.id, 'con', n, 'imágenes:\n' + urls.join('\n')); return 'prueba'; }
+  if (DRY) {
+    console.log('[PRUEBA] Publicaría', p.id, 'con', n, 'imágenes:\n' + urls.join('\n')); return 'prueba';
+  }
   const hijos = [];
   for (const u of urls) {
-    const j = await api('/me/media', { image_url: u, is_carousel_item: 'true' });
+    const j = await api('/' + IG_USER + '/media', { image_url: u, is_carousel_item: 'true' });
     hijos.push(j.id);
   }
   for (const h of hijos) await esperarListo(h);
-  const car = await api('/me/media', { media_type: 'CAROUSEL', children: hijos.join(','), caption });
+  const car = await api('/' + IG_USER + '/media', { media_type: 'CAROUSEL', children: hijos.join(','), caption });
   await esperarListo(car.id);
-  const pub = await api('/me/media_publish', { creation_id: car.id });
+  const pub = await api('/' + IG_USER + '/media_publish', { creation_id: car.id });
   const info = await api('/' + pub.id, { fields: 'permalink' }, 'GET').catch(() => ({}));
   return info.permalink || pub.id;
 }
 
 (async () => {
+  if (TOKEN) { const c = await api('/' + IG_USER, { fields: 'username' }, 'GET'); console.log('Permiso de Instagram OK: cuenta @' + c.username); }
   if (!DRY && !TOKEN) { console.log('Aún no hay permiso de Instagram (IG_TOKEN): no se publica nada.'); return; }
   const ahora = process.env.AHORA ? new Date(process.env.AHORA) : new Date();
-  const tandas = fs.readdirSync(path.join(raiz, 'tandas')).filter(t => fs.existsSync(path.join(raiz, 'tandas', t, 'publicaciones.json'))).sort();
+  const dirT = path.join(raiz, 'tandas');
+  const tandas = (fs.existsSync(dirT) ? fs.readdirSync(dirT) : []).filter(t => fs.existsSync(path.join(raiz, 'tandas', t, 'publicaciones.json'))).sort();
   const pendientes = [];
   for (const t of tandas) {
     for (const p of JSON.parse(fs.readFileSync(path.join(raiz, 'tandas', t, 'publicaciones.json'), 'utf8'))) {

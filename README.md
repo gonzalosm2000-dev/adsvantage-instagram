@@ -25,8 +25,7 @@ Publicaciones de [@adsvantage.es](https://www.instagram.com/adsvantage.es/) que 
 
 | Nombre | Qué es |
 |---|---|
-| `IG_TOKEN` | Permiso de Instagram (se saca de developers.facebook.com) |
-| `GH_PAT` | Token de GitHub para que se pueda renovar `IG_TOKEN` solo |
+| `IG_TOKEN` | Permiso PERMANENTE de Instagram: identificador del usuario del sistema «Publicador AV» del porfolio de Meta «Ads Vantage» (business.facebook.com > Usuarios del sistema) |
 | `TELEGRAM_TOKEN`, `TELEGRAM_CHAT` | Bot y chat de Telegram para los avisos |
 
 Las contraseñas y los tokens **nunca** van en archivos del repositorio.
