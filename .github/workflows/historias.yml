@@ -1,0 +1,25 @@
+# Sube a mano, una sola vez, las historias de destacadas/ (para las historias destacadas del perfil).
+name: Subir historias destacadas
+on:
+  workflow_dispatch:
+    inputs:
+      prueba:
+        description: 'Solo probar (no sube nada)'
+        type: boolean
+        default: true
+jobs:
+  historias:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Subir las historias
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT: ${{ secrets.TELEGRAM_CHAT }}
+          REPO: ${{ github.repository }}
+          DRY_RUN: ${{ inputs.prueba && '1' || '0' }}
+        run: node scripts/historias.js
