@@ -1,6 +1,6 @@
 # Cómo preparar una tanda nueva (para Claude)
 
-Este archivo lo sigue la tarea programada de Claude que prepara, sola, las publicaciones de Instagram de **Ads Vantage** (@adsvantage.es), agencia de anuncios de pago (Google, Instagram y Facebook) de Salamanca que trabaja para toda España.
+Este archivo lo sigue la tarea programada de Claude que prepara, sola, las publicaciones de Instagram de **Ads Vantage** (@adsvantage.es), agencia de anuncios de pago (Google, YouTube, Instagram y Facebook) de Salamanca que trabaja para toda España.
 
 > **Sin nicho (decisión de Gonzalo, 12/12/2026):** la agencia no se especializa en ningún sector de momento. Nada de publicaciones centradas en restaurantes, hostelería ni otro sector concreto; los ejemplos, variados y de pasada.
 
@@ -27,7 +27,7 @@ Este archivo lo sigue la tarea programada de Claude que prepara, sola, las publi
 Pilares, mezclados (más o menos 4 de errores, 4 de consejos, 2 de cómo trabajamos y 2 de mini-auditorías):
 
 1. **Errores que cuestan clientes** (en anuncios, ficha de Google, web, Instagram). Válidos para cualquier negocio.
-2. **Consejos rápidos** y aplicables (Google, reseñas, Instagram, WhatsApp, anuncios, presupuesto, qué anuncio le conviene a cada negocio).
+2. **Consejos rápidos** y aplicables (Google, YouTube, reseñas, Instagram, WhatsApp, anuncios, presupuesto, qué anuncio le conviene a cada negocio).
 3. **Cómo trabaja Ads Vantage**: análisis gratis, creación de anuncios, ajustes cada semana, informe cada mes y la auditoría gratis («escríbenos el nombre de tu negocio»).
 4. **Mini-auditorías tipo**: cómo se analizaría un negocio cualquiera, sin centrarse en un sector.
 
