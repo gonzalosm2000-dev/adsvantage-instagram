@@ -1,0 +1,23 @@
+# Manda por Telegram una o varias imágenes del repo (para guardarlas en el móvil). Se lanza a mano.
+name: Mandar imagen por Telegram
+on:
+  workflow_dispatch:
+    inputs:
+      archivos:
+        description: 'Rutas de las imágenes, separadas por espacios (p. ej. destacadas/4-historia-contacto.jpg)'
+        required: true
+jobs:
+  mandar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Mandar
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT: ${{ secrets.TELEGRAM_CHAT }}
+          ARCHIVOS: ${{ inputs.archivos }}
+        run: |
+          for f in $ARCHIVOS; do
+            curl -sf -F chat_id="$TELEGRAM_CHAT" -F document=@"$f" \
+              "https://api.telegram.org/bot$TELEGRAM_TOKEN/sendDocument" > /dev/null && echo "Mandada: $f"
+          done
