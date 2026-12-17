@@ -1,0 +1,19 @@
+# Manda un mensaje de texto por Telegram (para pasarle a Gonzalo enlaces o textos al móvil). Se lanza a mano.
+name: Mandar mensaje por Telegram
+on:
+  workflow_dispatch:
+    inputs:
+      texto:
+        description: 'Texto del mensaje'
+        required: true
+jobs:
+  mandar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Mandar
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT: ${{ secrets.TELEGRAM_CHAT }}
+          TEXTO: ${{ inputs.texto }}
+        run: node -e "require('./scripts/telegram').avisar(process.env.TEXTO)"
