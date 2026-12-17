@@ -76,6 +76,19 @@ async function publicar(tanda, p) {
   return info.permalink || pub.id;
 }
 
+// Historia «Nueva publicación» (imagenes/<id>/historia.jpg, la hace plantilla/generar.js).
+// Si falla, no pasa nada grave: el carrusel ya está publicado y solo se avisa.
+async function historia(tanda, p) {
+  const f = path.join(raiz, 'tandas', tanda, 'imagenes', p.id, 'historia.jpg');
+  if (!fs.existsSync(f)) return 'sin imagen';
+  const url = `https://raw.githubusercontent.com/${REPO}/${RAMA}/tandas/${tanda}/imagenes/${p.id}/historia.jpg`;
+  if (DRY) { console.log('[PRUEBA] Subiría la historia', url); return 'prueba'; }
+  const m = await api('/' + IG_USER + '/media', { image_url: url, media_type: 'STORIES' });
+  await esperarListo(m.id);
+  await api('/' + IG_USER + '/media_publish', { creation_id: m.id });
+  return 'ok';
+}
+
 (async () => {
   if (TOKEN) { const c = await api('/' + IG_USER, { fields: 'username' }, 'GET'); console.log('Permiso de Instagram OK: cuenta @' + c.username); }
   if (!DRY && !TOKEN) { console.log('Aún no hay permiso de Instagram (IG_TOKEN): no se publica nada.'); return; }
@@ -103,7 +116,15 @@ async function publicar(tanda, p) {
       const enlace = await publicar(t, p);
       estado[p.id] = { estado: DRY ? 'prueba' : 'publicada', fecha: ahora.toISOString(), enlace };
       cambiado = !DRY;
-      if (!DRY) await avisar(`✅ Publicado en Instagram: «${p.slides[0].title}»\n${enlace}`);
+      let h = '';
+      try {
+        const r = await historia(t, p);
+        if (r === 'ok') h = '\n📱 Y su historia «Nueva publicación».';
+      } catch (e) {
+        console.error(e);
+        h = `\n⚠️ La historia no se pudo subir: ${e.message}`;
+      }
+      if (!DRY) await avisar(`✅ Publicado en Instagram: «${p.slides[0].title}»\n${enlace}${h}`);
     } catch (e) {
       console.error(e);
       await avisar(`❌ Instagram: falló «${p.slides[0].title}»: ${e.message}. Se reintenta en 30 min.`);

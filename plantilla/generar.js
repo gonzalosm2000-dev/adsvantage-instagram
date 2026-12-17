@@ -63,6 +63,29 @@ function slideHtml(s, i, total) {
 <div class="top"><img src="${logoUri}" alt=""><span class="cnt">${i + 1}/${total}</span></div>${body}</body></html>`;
 }
 
+// Historia (1080 x 1920) que avisa de la publicación nueva: la portada en el centro.
+// La sube publicar.js justo después del carrusel.
+function historiaHtml(portadaUri) {
+  return `<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600&family=Sora:wght@700;800&display=block" rel="stylesheet">
+<style>*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{background:#0A0A0A;color:#fff;font-family:Inter,sans-serif;display:flex;flex-direction:column;align-items:center;
+  background-image:radial-gradient(900px 800px at 100% 0%,rgba(232,201,138,.18),transparent 60%),
+  radial-gradient(800px 700px at 0% 100%,rgba(184,138,62,.12),transparent 60%)}
+.gold{background:linear-gradient(135deg,#E8C98A,#B88A3E);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 .08em .06em 0}
+.k{margin-top:170px;font:800 64px Sora,sans-serif}
+.card{margin-top:60px;width:900px;height:1125px;border-radius:36px;overflow:hidden;box-shadow:0 30px 90px rgba(0,0,0,.6),0 0 0 2px rgba(232,201,138,.35)}
+.card img{width:100%;height:100%;display:block}
+.b{margin-top:70px;font:600 44px Inter;color:#d4d4d4;text-align:center;line-height:1.35}
+.b strong{font:800 46px Sora,sans-serif}
+</style></head><body>
+<div class="k gold">Nueva publicación</div>
+<div class="card"><img src="${portadaUri}" alt=""></div>
+<p class="b">Míralo entero en nuestro perfil<br><strong class="gold">@adsvantage.es</strong></p>
+</body></html>`;
+}
+
 for (const p of posts) {
   if (solo && p.id !== solo) continue;
   const out = path.join(tanda, 'imagenes', p.id);
@@ -78,5 +101,14 @@ for (const p of posts) {
       `--screenshot=${png}`, 'file://' + (linux ? '' : '/') + html.replace(/\\/g, '/')], { stdio: 'ignore' });
     if (jpg) execFileSync('convert', [png, '-quality', '92', path.join(out, name + '.jpg')]);
   });
+  // Historia con la portada
+  const portada = path.join(jpg ? tmp : out, '01.png');
+  const hHtml = path.join(tmp, `${p.id}-historia.html`);
+  fs.writeFileSync(hHtml, historiaHtml('data:image/png;base64,' + fs.readFileSync(portada).toString('base64')));
+  const hPng = path.join(jpg ? tmp : out, 'historia.png');
+  execFileSync(chrome, ['--headless=new', '--disable-gpu', '--hide-scrollbars', '--force-device-scale-factor=1',
+    ...(linux ? ['--no-sandbox'] : []), '--window-size=1080,1920', '--virtual-time-budget=6000',
+    `--screenshot=${hPng}`, 'file://' + (linux ? '' : '/') + hHtml.replace(/\\/g, '/')], { stdio: 'ignore' });
+  if (jpg) execFileSync('convert', [hPng, '-quality', '92', path.join(out, 'historia.jpg')]);
   console.log('Hecho:', p.id, p.slides.length, 'diapositivas');
 }
